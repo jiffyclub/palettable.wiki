@@ -1,7 +1,7 @@
 Color Maps
 ----------
 
-`colorbrewer2.org <http://colorbrewer2.org`_ has 3 map types: sequential, diverging, and qualitative.
+colorbrewer2.org has 3 map types: sequential, diverging, and qualitative.
 Each color map has between 3 and 12 defined colors.
 
 Examples
