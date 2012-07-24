@@ -59,7 +59,7 @@ attributes::
     # colors as a list of RGB 0-1 triplets (as used by matplotlib)
     bmap.mpl_colors
 
-    # matplotlib color map
+    # matplotlib color map (requires matplotlib)
     bmap.mpl_colormap
 
 The matplotlib color maps are created using
