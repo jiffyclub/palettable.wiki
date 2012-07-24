@@ -1,6 +1,5 @@
 Sequential color maps listed by name and number of defined colors:
 
-    Sequential
     Blues     :  {3, 4, 5, 6, 7, 8, 9}
     BuGn      :  {3, 4, 5, 6, 7, 8, 9}
     BuPu      :  {3, 4, 5, 6, 7, 8, 9}
