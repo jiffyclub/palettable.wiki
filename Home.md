@@ -8,6 +8,10 @@ matplotlib is not required to install or use brewer2mpl, though it is necessary 
 
 Note that the [colorbrewer2.org](http://colorbrewer2.org) color maps are already in matplotlib in the `matplotlib.cm` module. If all you need is a color bar then you can use those. You can see all of matplotlib's color maps at http://matplotlib.sourceforge.net/examples/pylab_examples/show_colormaps.html. (The capitalized ones are from [colorbrewer2.org](http://colorbrewer2.org).)
 
+## Download
+
+You can download the latest release of brewer2mpl from [PyPI](http://pypi.python.org/pypi/brewer2mpl) or the development version from the [GitHub repository](https://github.com/jiffyclub/brewer2mpl).
+
 ## Documentation
 
  * [Usage](https://github.com/jiffyclub/brewer2mpl/wiki/Usage)
