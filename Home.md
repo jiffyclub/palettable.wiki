@@ -18,3 +18,7 @@ You can download the latest release of brewer2mpl from [PyPI](http://pypi.python
  * [Sequential Color Maps](https://github.com/jiffyclub/brewer2mpl/wiki/Sequential)
  * [Diverging Color Maps](https://github.com/jiffyclub/brewer2mpl/wiki/Diverging)
  * [Qualitative Color Maps](https://github.com/jiffyclub/brewer2mpl/wiki/Qualitative)
+
+## Change Log
+
+See https://github.com/jiffyclub/brewer2mpl/blob/master/CHANGELOG.rst.
