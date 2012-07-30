@@ -12,6 +12,10 @@ Note that the [colorbrewer2.org](http://colorbrewer2.org) color maps are already
 
 You can download the latest release of brewer2mpl from [PyPI](http://pypi.python.org/pypi/brewer2mpl) or the development version from the [GitHub repository](https://github.com/jiffyclub/brewer2mpl).
 
+## Install
+
+brewer2mpl is pure Python and has no hard dependencies so it should be simple to install. brewer2mpl requires Python 2.6+. It can be installed with pip, easy_install, or from source with `python setup.py install`. [matplotlib](http://matplotlib.sourceforge.net) is required to get matplotlib color maps, but is not required for installation or other usage of brewer2mpl.
+
 ## Documentation
 
  * [Usage](https://github.com/jiffyclub/brewer2mpl/wiki/Usage)
