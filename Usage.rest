@@ -30,14 +30,14 @@ Color maps are accessed by name, type, and number::
     bmap = brewer2mpl.get_map('Paired', 'Qualitative', 5)
 
 If you want a color map reversed from how it is given by colorbrewer2.org
-set the `reverse` keyword to `True`::
+set the ``reverse`` keyword to ``True``::
 
     bmap = brewer2mpl.get_map('Paired', 'Qualitative', 5, reverse=True)
 
-`BrewerMap` Objects
-~~~~~~~~~~~~~~~~~~~
+``BrewerMap`` Objects
+~~~~~~~~~~~~~~~~~~~~~
 
-Color maps are represented by `BrewerMap` objects. They have a few useful
+Color maps are represented by ``BrewerMap`` objects. They have a few useful
 attributes::
 
     # colorbrewer2.org url.
@@ -62,13 +62,13 @@ attributes::
     bmap.mpl_colormap
 
 To launch your browser and see a color map at colorbrewer2.org use the
-`colorbrewer2` method::
+``colorbrewer2`` method::
 
     bmap.colorbrewer2()
 
 The matplotlib color maps are created using
-`matplotlib.colors.LinearSegmentedColormap.from_list`. If you want to pass
-options to that method use the `BrewerMap.get_mpl_colormap` method::
+``matplotlib.colors.LinearSegmentedColormap.from_list``. If you want to pass
+options to that method use the ``BrewerMap.get_mpl_colormap`` method::
 
     cmap = bmap.get_mpl_colormap(N=1000, gamma=2.0)
 
@@ -76,9 +76,9 @@ Direct Access
 ~~~~~~~~~~~~~
 
 If you know the color map you want there is a shortcut for direct access.
-You can import the `sequential`, `diverging`, or `qualitative` modules
-from `brewer2mpl`. On the module namespace are dictionaries containing
-`BrewerMap` objects keyed by number of defined colors.
+You can import the ``sequential``, ``diverging``, or ``qualitative`` modules
+from ``brewer2mpl``. On the module namespace are dictionaries containing
+``BrewerMap`` objects keyed by number of defined colors.
 
 Say you want the Dark2 qualitative color map with 7 colors. To get it
 directly you can do::
@@ -86,7 +86,7 @@ directly you can do::
     from brewer2mpl import qualitative
     bmap = qualitative.Dark2[7]
 
-There is also a special key `'max'` for each name that points to the
+There is also a special key ``'max'`` for each name that points to the
 color map with the most defined colors::
 
     from brewer2mpl import sequential
