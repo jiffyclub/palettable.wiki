@@ -23,6 +23,13 @@ brewer2mpl is pure Python and has no hard dependencies so it should be simple to
  * [Diverging Color Maps](https://github.com/jiffyclub/brewer2mpl/wiki/Diverging)
  * [Qualitative Color Maps](https://github.com/jiffyclub/brewer2mpl/wiki/Qualitative)
 
+## Examples
+
+Some examples of brewer2mpl in use by others:
+
+* http://nbviewer.ipython.org/5357268
+* http://nbviewer.ipython.org/urls/raw.github.com/cs109/content/master/lec_03_statistical_graphs.ipynb
+
 ## Change Log
 
 See https://github.com/jiffyclub/brewer2mpl/blob/master/CHANGELOG.rst.
