@@ -25,6 +25,8 @@ brewer2mpl is pure Python and has no hard dependencies so it should be simple to
 
 ## Examples
 
+brewer2mpml color maps displayed using ipythonblocks: http://nbviewer.ipython.org/github/jiffyclub/brewer2mpl/blob/master/demo/brewer2mpl_maps.ipynb
+
 Some examples of brewer2mpl in use by others:
 
 * http://nbviewer.ipython.org/5357268
