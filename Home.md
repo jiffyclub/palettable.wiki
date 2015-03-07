@@ -1,0 +1,1 @@
+brewer2mpl is now Palettable! The documentation has moved to https://jiffyclub.github.io/palettable/. The brewer2mpl documentation is still available [here](brewer2mpl).
